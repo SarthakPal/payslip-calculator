@@ -12,7 +12,6 @@ import com.tesco.payslip.model.PayLine;
 import com.tesco.payslip.model.PaySlip;
 import com.tesco.payslip.model.Shift;
 import com.tesco.payslip.model.Skill;
-import com.tesco.payslip.rate.RateCard;
 import com.tesco.payslip.rate.Ratecard;
 import org.junit.jupiter.api.Test;
 
